@@ -81,9 +81,7 @@
         <rect x="142" y="220" width="84" height="26" rx="13" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
         <text x="184" y="237">Node.js</text>
         <rect x="236" y="220" width="94" height="26" rx="13" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
-        <text x="283" y="237">MongoDB</text>
-         <rect x="340" y="220" width="96" height="26" rx="13" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
-        <text x="388" y="237">MySQL</text>
+        <text x="283" y="237">MongoDB / MySQL</text>
         <rect x="340" y="220" width="96" height="26" rx="13" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
         <text x="388" y="237">AI / RAG</text>
       </g>
