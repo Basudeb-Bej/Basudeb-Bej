@@ -87,7 +87,6 @@
       </g>
     </g>
 
-    <!-- code window -->
     <g>
       <rect x="560" y="34" width="390" height="212" rx="12" fill="#0d1117" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.12"/>
       <rect x="560" y="34" width="390" height="30" rx="12" fill="#ffffff" fill-opacity="0.05"/>
